@@ -6,47 +6,161 @@
     <title>Batch 27 | ACC Business Club</title>
     <link rel="icon" type="image/png" href="assets/acc_bc.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/global.css">
 </head>
 <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="noise-overlay"></div>
+
     <header class="header">
-        <div class="container">
+        <div class="header-content">
             <div class="logo">
                 <img src="assets/acc_bc.png" alt="ACC Business Club" class="logo-img">
-                <span>ACC Business Club</span>
+                <span class="logo-text">ACC Business Club</span>
             </div>
             <nav class="nav">
-                <a href="#challenges">Challenges & Solutions</a>
-                <a href="#resources">Resources</a>
+                <a href="#about" class="nav-link">
+                    <span>About</span>
+                    <span class="nav-line"></span>
+                </a>
+                <a href="#challenges" class="nav-link">
+                    <span>Challenges & Solutions</span>
+                    <span class="nav-line"></span>
+                </a>
+                <a href="#resources" class="nav-link">
+                    <span>Resources</span>
+                    <span class="nav-line"></span>
+                </a>
             </nav>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+            </div>
         </div>
     </header>
 
     <main>
         <section class="hero">
+            <div class="hero-bg">
+                <div class="hero-shape shape-1"></div>
+                <div class="hero-shape shape-2"></div>
+                <div class="hero-shape shape-3"></div>
+            </div>
             <div class="container">
-                <h1>Welcome, Batch 27!</h1>
-                <p class="hero-subtitle">Your journey to business excellence starts here. We've identified key challenges and prepared solutions to help you thrive.</p>
-                <a href="#challenges" class="btn-primary">Explore Challenges</a>
+                <div class="hero-content">
+                    <div class="hero-label">Adamjee Cantonment College</div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Welcome,</span>
+                        <span class="title-line accent">Batch 27!</span>
+                    </h1>
+                    <p class="hero-subtitle">Your journey to business excellence starts here. We've identified key challenges and prepared practical solutions to help you thrive in ACC Business Club.</p>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Total Members</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Events</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years</span>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#challenges" class="btn-primary">
+                            <span>Explore Challenges</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#about" class="btn-secondary">
+                            <span>Learn More</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-card-inner">
+                            <span class="hero-card-number">27</span>
+                            <span class="hero-card-text">New Era of Business</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="section-label">About the Club</span>
+                        <h2>Empowering Future Business Leaders</h2>
+                        <p>ACC Business Club is the premier student-led organization at Adamjee Cantonment College, dedicated to fostering entrepreneurship, leadership, and practical business skills among students.</p>
+                        <p>Founded in 2015, we have grown from a small group of enthusiastic students to a thriving community of 500+ members.</p>
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <i class="fas fa-bullseye"></i>
+                                <div>
+                                    <h4>Our Mission</h4>
+                                    <p>To nurture entrepreneurial mindsets and develop future business leaders through practical exposure and collaborative learning.</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <i class="fas fa-eye"></i>
+                                <div>
+                                    <h4>Our Vision</h4>
+                                    <p>To be the leading student business club in Bangladesh, creating impactful leaders who shape the future of commerce.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="about-card">
+                            <div class="about-card-stat">
+                                <span class="number">2015</span>
+                                <span class="label">Founded</span>
+                            </div>
+                            <div class="about-card-stat">
+                                <span class="number">500+</span>
+                                <span class="label">Members</span>
+                            </div>
+                            <div class="about-card-stat">
+                                <span class="number">50+</span>
+                                <span class="label">Events</span>
+                            </div>
+                            <div class="about-card-stat">
+                                <span class="number">5+</span>
+                                <span class="label">Years</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="challenges" class="challenges">
             <div class="container">
-                <h2>Challenges & Solutions</h2>
-                <p class="section-intro">Here are the 10 key challenges we identified for Batch 27, along with practical solutions:</p>
+                <div class="section-header">
+                    <span class="section-label">Overview</span>
+                    <h2>Challenges & Solutions</h2>
+                    <p class="section-intro">As a new batch joining an established club, Batch 27 faces unique challenges. We've identified 10 key areas and prepared practical solutions to ensure your smooth transition and growth.</p>
+                </div>
 
                 <div class="challenge-grid">
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">1</span>
-                            <h3>Low Member Engagement</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">01</div>
+                        <h3>Low Member Engagement</h3>
                         <p class="problem">As a relatively new batch, many members are still adjusting and may not actively participate yet. Some feel hesitant due to unfamiliarity with seniors or club activities.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Organize beginner-friendly interactive sessions (ice-breakers, simple business games)</li>
                                 <li>Encourage members to take small, low-pressure roles</li>
@@ -55,14 +169,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">2</span>
-                            <h3>Lack of Clear Communication</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">02</div>
+                        <h3>Lack of Clear Communication</h3>
                         <p class="problem">Batch 27 members may sometimes miss updates or feel slightly disconnected, especially since they joined later than Batch 26.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Ensure all Batch 27 members are added to main communication groups</li>
                                 <li>Share clear and simple weekly updates</li>
@@ -71,14 +183,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">3</span>
-                            <h3>Unclear Roles for New Members</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">03</div>
+                        <h3>Unclear Roles for New Members</h3>
                         <p class="problem">Batch 27 members may not fully understand where they fit in or how they can contribute to the club.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Clearly explain available roles and opportunities</li>
                                 <li>Allow members to explore different teams (marketing, events, etc.)</li>
@@ -87,14 +197,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">4</span>
-                            <h3>Limited Real-World Exposure</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">04</div>
+                        <h3>Limited Real-World Exposure</h3>
                         <p class="problem">New members may not yet have experienced the practical side of business activities within the club.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Introduce simple real-world activities (mini case studies, idea pitching)</li>
                                 <li>Encourage participation in guest sessions and workshops</li>
@@ -103,14 +211,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">5</span>
-                            <h3>Lack of Confidence</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">05</div>
+                        <h3>Lack of Confidence</h3>
                         <p class="problem">Students may feel less confident sharing ideas or participating actively compared to seniors.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Create a supportive and non-judgmental environment</li>
                                 <li>Start with small group discussions</li>
@@ -119,14 +225,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">6</span>
-                            <h3>Low Awareness</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">06</div>
+                        <h3>Low Awareness</h3>
                         <p class="problem">Not all students may fully understand the purpose, benefits, or opportunities of the business club.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Conduct an introduction session about the club</li>
                                 <li>Share success stories and achievements</li>
@@ -135,14 +239,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">7</span>
-                            <h3>Skill Development Gap</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">07</div>
+                        <h3>Skill Development Gap</h3>
                         <p class="problem">Members may feel they are not yet gaining enough practical business skills.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Arrange basic skill workshops (communication, marketing basics, teamwork)</li>
                                 <li>Start learning-focused mini sessions during meetings</li>
@@ -151,14 +253,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">8</span>
-                            <h3>Weak Connections Within Batch 27</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">08</div>
+                        <h3>Weak Connections Within Batch 27</h3>
                         <p class="problem">Since members are newly joined, students may not know each other well, affecting teamwork.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Organize team-building activities specifically for Batch 27</li>
                                 <li>Create small working groups or project teams</li>
@@ -167,14 +267,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">9</span>
-                            <h3>Inconsistent Participation</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">09</div>
+                        <h3>Inconsistent Participation</h3>
                         <p class="problem">Members may attend irregularly due to lack of habit or unclear expectations.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Set a fixed and predictable schedule</li>
                                 <li>Keep activities engaging and beginner-friendly</li>
@@ -183,14 +281,12 @@
                         </div>
                     </div>
 
-                    <div class="challenge-card">
-                        <div class="challenge-header">
-                            <span class="challenge-number">10</span>
-                            <h3>Lack of Feedback</h3>
-                        </div>
+                    <div class="challenge-card" data-tilt>
+                        <div class="challenge-number">10</div>
+                        <h3>Lack of Feedback</h3>
                         <p class="problem">Members may hesitate to share feedback, so their concerns or ideas remain unheard.</p>
                         <div class="solution-box">
-                            <h4><i class="fas fa-lightbulb"></i> Solutions:</h4>
+                            <h4><i class="fas fa-lightbulb"></i> Solutions</h4>
                             <ul>
                                 <li>Use anonymous feedback forms</li>
                                 <li>Encourage open discussions in a comfortable setting</li>
@@ -204,35 +300,115 @@
 
         <section id="resources" class="resources">
             <div class="container">
-                <h2>Quick Resources</h2>
-                <div class="resource-grid">
-                    <div class="resource-card">
-                        <div class="resource-icon">
+                <div class="section-header">
+                    <span class="section-label">Quick Access</span>
+                    <h2>Resources</h2>
+                    <p class="section-intro">Everything you need to navigate your journey with ACC Business Club. From club constitution to upcoming events, find all essential information here.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <div class="bento-card bento-large">
+                        <div class="bento-icon">
                             <i class="fas fa-file-alt"></i>
                         </div>
                         <h3>Club Constitution</h3>
-                        <p>Learn about our mission, values, and structure</p>
+                        <p>Our governing document outlining the club's mission, values, organizational structure, member rights and responsibilities, and code of conduct. Updated for the 2025-2026 term.</p>
+                        <div class="bento-tags">
+                            <span class="bento-tag">Mission</span>
+                            <span class="bento-tag">Values</span>
+                            <span class="bento-tag">Structure</span>
+                        </div>
+                        <div class="bento-hover">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
                     </div>
-                    <div class="resource-card">
-                        <div class="resource-icon">
+                    
+                    <div class="bento-card">
+                        <div class="bento-icon">
                             <i class="fas fa-calendar-alt"></i>
                         </div>
-                        <h3>Event Calendar</h3>
-                        <p>Stay updated with upcoming activities and deadlines</p>
+                        <h3>Event Calendar 2026</h3>
+                        <p>Complete schedule of workshops, competitions, guest sessions, and networking events for the year. Mark your calendars!</p>
+                        <div class="bento-meta">
+                            <span><i class="fas fa-calendar"></i> Updated Weekly</span>
+                        </div>
                     </div>
-                    <div class="resource-card">
-                        <div class="resource-icon">
+                    
+                    <div class="bento-card">
+                        <div class="bento-icon">
                             <i class="fas fa-users"></i>
                         </div>
                         <h3>Member Guidelines</h3>
-                        <p>Understand expectations and opportunities</p>
+                        <p>Everything about membership tiers, attendance policies, contribution opportunities, and benefits package.</p>
+                        <div class="bento-meta">
+                            <span><i class="fas fa-check-circle"></i> Mandatory Read</span>
+                        </div>
                     </div>
-                    <div class="resource-card">
-                        <div class="resource-icon">
+                    
+                    <div class="bento-card">
+                        <div class="bento-icon">
                             <i class="fas fa-comments"></i>
                         </div>
-                        <h3>Contact Representatives</h3>
-                        <p>Reach out to your Batch 27 representatives</p>
+                        <h3>Batch 27 Representatives</h3>
+                        <p>Meet your batch representatives who serve as the bridge between Batch 27 members and the executive committee.</p>
+                        <div class="bento-meta">
+                            <span><i class="fas fa-user-friends"></i> 3 Representatives</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Achievements</h3>
+                        <p>Our track record of success in inter-college business competitions and events over the years.</p>
+                        <div class="bento-meta">
+                            <span><i class="fas fa-medal"></i> 15+ Awards</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="fas fa-photo-video"></i>
+                        </div>
+                        <h3>Photo Gallery</h3>
+                        <p>Memories from our past events, workshops, and gatherings. Relive the moments that defined our journey.</p>
+                        <div class="bento-meta">
+                            <span><i class="fas fa-images"></i> 500+ Photos</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Contact Us</h3>
+                        <p>Get in touch with the executive committee for inquiries about membership, events, or partnerships.</p>
+                        <div class="bento-meta">
+                            <span><i class="fas fa-clock"></i> 24h Response</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card bento-highlight">
+                        <div class="bento-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Join a Team</h3>
+                        <p>Interested in contributing? Explore opportunities in Marketing, Events, Finance, or Creative teams.</p>
+                        <a href="https://accbusinessclub.cloud/" class="bento-link">Apply Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Build Your Future?</h2>
+                    <p>Join ACC Business Club today and be part of a community that's shaping the next generation of business leaders.</p>
+                    <div class="cta-buttons">
+                        <a href="https://accbusinessclub.cloud/" class="btn-primary">Become a Member</a>
+                        <a href="https://accbusinessclub.cloud/#resources" class="btn-outline">View Upcoming Events</a>
                     </div>
                 </div>
             </div>
@@ -241,7 +417,45 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 ACC Business Club. Empowering future leaders.</p>
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <img src="assets/acc_bc.png" alt="ACC Business Club">
+                        <div>
+                            <span class="logo-name">ACC Business Club</span>
+                            <span class="logo-tagline">Empowering Future Leaders</span>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <div class="footer-col">
+                            <h4>Quick Links</h4>
+                            <a href="https://accbusinessclub.cloud/#about">About</a>
+                            <a href="https://accbusinessclub.cloud/#challenges">Challenges</a>
+                            <a href="https://accbusinessclub.cloud/#resources">Resources</a>
+                        </div>
+                        <div class="footer-col">
+                            <h4>Connect</h4>
+                            <a href="https://www.facebook.com/ACCbusinessclub/" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                            <a href="https://www.instagram.com/abcigofficial/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                        </div>
+                        <div class="footer-col">
+                            <h4>Contact</h4>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:adamjee.business.club@gmail.com">adamjee.business.club@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+8801533362682">+8801533362682</a>
+                            </div>
+                            <p><i class="fas fa-map-marker-alt"></i> Adamjee Cantonment College, Dhaka</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 ACC Business Club. All rights reserved. Made with <i class="fas fa-heart"></i> by <a href="https://github.com/ASAYMAN69" target="_blank">AS Ayman</a>.</p>
+                </div>
+            </div>
         </div>
     </footer>
 
